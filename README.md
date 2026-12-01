@@ -1,5 +1,10 @@
 # Diabetes Prediction with Machine Learning
 
+<a href="https://faizarashid-ai.github.io/Diabetes-Prediction-ML/"><img src="assets/page_preview.png" alt="Preview of the interactive project page. Click to open it." width="100%"></a>
+
+**[Open the interactive project page](https://faizarashid-ai.github.io/Diabetes-Prediction-ML/)** with the 3D results chart and a step-by-step view of how it works.
+
+
 Classical machine learning models for predicting diabetes on two datasets, plus a Streamlit risk predictor that explains each prediction with SHAP. Based on the comparison in [this paper](https://link.springer.com/article/10.1007/s44174-023-00104-w).
 
 > This is a learning project, not a medical tool. Its predictions must not be used for diagnosis.
